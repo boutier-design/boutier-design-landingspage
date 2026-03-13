@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1e45"/>
+      <stop offset="1" stop-color="#1e2a55"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f94d2"/>
+      <stop offset="1" stop-color="#4e3c90"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="280" fill="url(#bg)"/>
+  <circle cx="700" cy="80" r="200" fill="#2f94d2" fill-opacity="0.06"/>
+  <circle cx="100" cy="240" r="120" fill="#4e3c90" fill-opacity="0.08"/>
+  <!-- Full-width hero -->
+  <rect x="0" y="0" width="800" height="46" fill="#ffffff" fill-opacity="0.04"/>
+  <rect x="30" y="17" width="90" height="12" rx="3" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="320" y="18" width="40" height="8" rx="2" fill="#ffffff" fill-opacity="0.2"/>
+  <rect x="372" y="18" width="40" height="8" rx="2" fill="#ffffff" fill-opacity="0.2"/>
+  <rect x="424" y="18" width="40" height="8" rx="2" fill="#ffffff" fill-opacity="0.2"/>
+  <rect x="660" y="12" width="110" height="22" rx="11" fill="url(#accent)" fill-opacity="0.7"/>
+  <!-- Hero large text + image -->
+  <rect x="30" y="68" width="340" height="26" rx="5" fill="#ffffff" fill-opacity="0.8"/>
+  <rect x="30" y="102" width="280" height="10" rx="3" fill="#ffffff" fill-opacity="0.35"/>
+  <rect x="30" y="120" width="260" height="10" rx="3" fill="#ffffff" fill-opacity="0.28"/>
+  <rect x="30" y="150" width="120" height="32" rx="16" fill="url(#accent)"/>
+  <rect x="164" y="150" width="100" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+  <!-- Service cards row -->
+  <rect x="30" y="200" width="160" height="56" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <rect x="44" y="214" width="24" height="24" rx="6" fill="#2f94d2" fill-opacity="0.3"/>
+  <rect x="76" y="218" width="80" height="7" rx="2" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="76" y="232" width="60" height="5" rx="2" fill="#ffffff" fill-opacity="0.25"/>
+  <rect x="205" y="200" width="160" height="56" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <rect x="219" y="214" width="24" height="24" rx="6" fill="#4e3c90" fill-opacity="0.3"/>
+  <rect x="251" y="218" width="80" height="7" rx="2" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="251" y="232" width="60" height="5" rx="2" fill="#ffffff" fill-opacity="0.25"/>
+  <!-- Right building image -->
+  <rect x="430" y="58" width="340" height="200" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <rect x="445" y="73" width="310" height="170" rx="8" fill="#2f94d2" fill-opacity="0.1"/>
+  <!-- Abstract building shapes -->
+  <rect x="480" y="110" width="50" height="120" rx="4" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="540" y="90" width="70" height="140" rx="4" fill="#ffffff" fill-opacity="0.16"/>
+  <rect x="620" y="120" width="50" height="110" rx="4" fill="#ffffff" fill-opacity="0.10"/>
+  <rect x="680" y="100" width="60" height="130" rx="4" fill="#ffffff" fill-opacity="0.13"/>
+  <!-- Ground -->
+  <rect x="465" y="225" width="280" height="8" rx="2" fill="#ffffff" fill-opacity="0.08"/>
+  <text x="400" y="266" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffffff" fill-opacity="0.35" letter-spacing="2">BOUWTEAM NV</text>
+</svg>

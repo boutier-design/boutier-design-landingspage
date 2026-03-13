@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1e45"/>
+      <stop offset="1" stop-color="#2d1635"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eb575b"/>
+      <stop offset="1" stop-color="#6a247f"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="280" fill="url(#bg)"/>
+  <circle cx="320" cy="140" r="160" fill="#6a247f" fill-opacity="0.1"/>
+  <!-- Brand identity layout -->
+  <!-- Logo large -->
+  <rect x="40" y="40" width="160" height="100" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <circle cx="90" cy="90" r="28" fill="url(#accent)" fill-opacity="0.6"/>
+  <rect x="126" y="78" width="56" height="10" rx="3" fill="#ffffff" fill-opacity="0.6"/>
+  <rect x="126" y="96" width="38" height="6" rx="2" fill="#ffffff" fill-opacity="0.3"/>
+  <!-- Color swatches -->
+  <rect x="40" y="156" width="36" height="36" rx="8" fill="#1a1e45"/>
+  <rect x="84" y="156" width="36" height="36" rx="8" fill="#eb575b"/>
+  <rect x="128" y="156" width="36" height="36" rx="8" fill="#ec9137"/>
+  <rect x="172" y="156" width="36" height="36" rx="8" fill="#6a247f"/>
+  <!-- Typography showcase -->
+  <rect x="220" y="40" width="148" height="200" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <rect x="234" y="56" width="80" height="16" rx="3" fill="#ffffff" fill-opacity="0.7"/>
+  <rect x="234" y="80" width="100" height="10" rx="3" fill="#ffffff" fill-opacity="0.45"/>
+  <rect x="234" y="98" width="90" height="10" rx="3" fill="#ffffff" fill-opacity="0.35"/>
+  <rect x="234" y="128" width="110" height="6" rx="2" fill="#ffffff" fill-opacity="0.2"/>
+  <rect x="234" y="142" width="100" height="6" rx="2" fill="#ffffff" fill-opacity="0.18"/>
+  <rect x="234" y="156" width="115" height="6" rx="2" fill="#ffffff" fill-opacity="0.16"/>
+  <rect x="234" y="192" width="80" height="24" rx="12" fill="url(#accent)" fill-opacity="0.8"/>
+  <!-- Business card hint -->
+  <rect x="40" y="208" width="160" height="28" rx="6" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <circle cx="58" cy="222" r="7" fill="url(#accent)" fill-opacity="0.6"/>
+  <rect x="72" y="218" width="60" height="5" rx="2" fill="#ffffff" fill-opacity="0.5"/>
+  <rect x="72" y="227" width="42" height="4" rx="2" fill="#ffffff" fill-opacity="0.25"/>
+  <text x="200" y="266" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffffff" fill-opacity="0.35" letter-spacing="2">KAFFEE NOIR</text>
+</svg>
